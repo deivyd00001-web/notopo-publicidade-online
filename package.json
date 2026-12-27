@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Plataforma de anúncios No Topo da Publicidade","engines":{"node":">=22.5.0"},"main":"server.js","name":"no-topo-da-publicidade","scripts":{"start":"node server.js"},"version":"1.0.0"}
